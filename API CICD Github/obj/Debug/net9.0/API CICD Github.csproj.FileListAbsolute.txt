@@ -1,0 +1,33 @@
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\appsettings.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.staticwebassets.endpoints.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.exe
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.deps.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.runtimeconfig.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.dll
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\API CICD Github.pdb
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\User\ASP.NET Core Projects\API CICD Github\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.csproj.AssemblyReference.cache
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.AssemblyInfoInputs.cache
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.AssemblyInfo.cs
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.csproj.CoreCompileInputs.cache
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\scopedcss\bundle\API CICD Github.styles.css
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets\msbuild.API CICD Github.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets\msbuild.API CICD Github.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets\msbuild.build.API CICD Github.props
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.API CICD Github.props
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.API CICD Github.props
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD.8C96D53B.Up2Date
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.dll
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\refint\API CICD Github.dll
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.pdb
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\API CICD Github.genruntimeconfig.cache
+C:\Users\User\ASP.NET Core Projects\API CICD Github\obj\Debug\net9.0\ref\API CICD Github.dll

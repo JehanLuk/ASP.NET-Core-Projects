@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MsEt4MmALQzmoJ75uBRKAVsbkxvqi4wuALPEX2iinZs=",
+  "Source": "API CICD Github",
+  "BasePath": "_content/API CICD Github",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

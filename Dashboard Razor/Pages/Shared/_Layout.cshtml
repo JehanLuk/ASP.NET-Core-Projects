@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Dashboard_Razor</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/layout.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Dashboard_Razor.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="wrapper">
+        <aside class="profileInfo">
+
+        </aside>
+
+        <div class="main-layout">
+            <header class="menu">
+
+            </header>
+            
+            <main role="main" class="container">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <footer>
+
+    </footer>
+
+    <script src="~/js/site.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

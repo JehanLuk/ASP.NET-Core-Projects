@@ -1,0 +1,94 @@
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\appsettings.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.staticwebassets.runtime.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.staticwebassets.endpoints.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.exe
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.deps.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.runtimeconfig.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.dll
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\bin\Debug\net9.0\Dashboard Razor.pdb
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.AssemblyInfoInputs.cache
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.AssemblyInfo.cs
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.csproj.CoreCompileInputs.cache
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.RazorAssemblyInfo.cache
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.RazorAssemblyInfo.cs
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\scopedcss\bundle\Dashboard Razor.styles.css
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\sbxdvgu52z-61n19gt1b8.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\4g4bkuuuwd-xtxxf3hu2r.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\qvenxp4qb7-bqjiyaj88i.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\g2eo665eac-c2jlpeoesf.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\8zcur7za8l-erw9l3u2r3.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\67t26a8337-aexeepp0ev.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\7wtvesvfdn-d7shbmvgxk.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\9ku5kbhlo0-ausgxo2sd3.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\ry4db22kqc-k8d9w2qqmf.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\65mbvenen9-cosvhxvwiu.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\ob1vxtjri4-ub07r2b239.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\fnf6yhku86-fvhpjtyr6v.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\yknmkbbxhs-b7pk76d08c.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\kudus82au2-fsbi9cje9m.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\jyu01pvmss-rzd6atqjts.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\z7mtpy22a1-ee0r1s7dh0.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\0hqvp3nkev-dxx9fxp4il.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\qrn78chttq-jd9uben2k1.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\twpqbw17tb-khv3u5hwcm.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\259ue7sv6m-r4e9w2rdcm.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\vgc8tcs9b2-lcd1t2u6c8.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\4v8r9fa36m-c2oey78nd0.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\02yentfgup-tdbxkamptv.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\6vi2voxfyf-j5mq2jizvt.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\zwhngfw08a-06098lyss8.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\7tqj0olb57-nvvlpmu67g.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\cs12rymhwh-s35ty4nyc5.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\62av2yna03-pj5nd1wqec.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\5u0a09bofp-46ein0sx1k.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\0iwa3shyao-v0zj4ognzu.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\ze7rdsbljp-37tfw0ft22.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\t3o30dhfu2-hrwsygsryq.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\nrf7zt4j11-pk9g2wxc8p.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\q7w83xwsy8-ft3s53vfgj.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\el5v7s308k-6cfz1n2cew.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\v1rt1bxs36-6pdc2jztkx.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\dgbe1fww40-493y06b0oq.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\byhw5mecsy-iovd86k7lj.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\emxed776ka-vr1egmr9el.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\lyvrsnyve9-kbrnm935zg.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\n2rk0u09zc-jj8uyg4cgr.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\6cko4ky622-y7v9cxd14o.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\g4e33hh8hm-notf2xhcfb.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\69xc0t4gzr-h1s4sie4z3.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\fowa33dtbr-63fj8s7r0e.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\kafyvbvois-0j3bgjxly4.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\726h2kal9o-47otxtyo56.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\fq8ztbfgza-4v8eqarkd7.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\oczwj8japb-356vix0kms.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\3no1fudcz1-83jwlth58m.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\n8g3693i2n-mrlpezrjn3.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\1p3gbky5ri-lzl9nlhx6b.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\x3ds3dwweg-ag7o75518u.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\icr2kn3doe-x0q3zqp4vz.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\j59f2rjt8p-0i3buxo5is.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\keucud49cr-o1o13a6vjx.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\0v5n36cdk0-ttgo8qnofa.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\z96mxydqcc-2z0ns9nrw6.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\jx9r1ps3jn-muycvpuwrr.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\71eb62bnt6-87fc7y1x7t.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\ukm7qjyawc-mlv21k5csn.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets\msbuild.Dashboard Razor.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets\msbuild.Dashboard Razor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets\msbuild.build.Dashboard Razor.props
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.Dashboard Razor.props
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.Dashboard Razor.props
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.dll
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\refint\Dashboard Razor.dll
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.pdb
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\Dashboard Razor.genruntimeconfig.cache
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\ref\Dashboard Razor.dll
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\wsay18sy83-1zylx136sh.gz
+C:\Users\User\ASP.NET Core Projects\Dashboard Razor\obj\Debug\net9.0\compressed\qghrprqan1-oza5x044s9.gz
